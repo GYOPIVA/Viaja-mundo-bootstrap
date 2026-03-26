@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+.hero-img {
+    height: 60vh;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+
+.card-img-custom {
+    height: 200px;
+    object-fit: cover;
+}
+
+.hover-card {
+    transition: transform 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+}
+
+body {
+    padding-top: 56px;
+}
